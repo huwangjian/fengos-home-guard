@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_desc">FengOS 桌面守护：让 HOME 键打开原生桌面</string>
+</resources>
